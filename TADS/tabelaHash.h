@@ -3,7 +3,7 @@
 
 // Nó da lista encadeada para tratamento de colisões
 typedef struct NoHash {
-    int chave;               // ID/Matrícula do funcionário
+    int chave;              
     int numero_registro;     // Posição correspondente no arquivo em disco
     struct NoHash *proximo;  // Ponteiro para o próximo nó em caso de colisão
 } NoHash;
@@ -14,7 +14,7 @@ typedef struct {
     int tamanho;             // Tamanho da tabela (capacidade máxima)
 } TabelaHash;
 
-// Interface Pública do TAD
+
 
 // Aloca a memória para a tabela e inicializa os buckets com NULL
 TabelaHash* criarTabelaHash(int tamanho);
@@ -25,7 +25,7 @@ int calcularHash(int chave, int tamanho);
 // Insere o par <chave, numero_registro> na tabela
 void inserirHash(TabelaHash *ht, int chave, int numero_registro);
 
-// Realiza a busca por uma chave. 
+// Realiza a busca por uma chave
 // O parâmetro 'colisoes' é um ponteiro que retorna a quantidade de colisões encontradas nesta busca específica.
 // Retorna o numero_registro se encontrar, ou -1 caso não exista.
 int buscarHash(TabelaHash *ht, int chave, int *colisoes);

@@ -46,12 +46,12 @@ int obterBalanceamento(NoAVL *N) {
     return altura(N->esq) - altura(N->dir);
 }
 
-// Implementação das funções públicas da interface
+// Implementação das funções
 NoAVL* criarNoAVL(int chave, int numero_registro) {
     NoAVL* novo = (NoAVL*)malloc(sizeof(NoAVL));
     if (novo) {
         novo->chave = chave;
-        novo->numero_registro = numero_registro; // Agora armazena a posição no disco
+        novo->numero_registro = numero_registro; 
         novo->esq = NULL;
         novo->dir = NULL;
         novo->altura = 1; 

@@ -46,7 +46,7 @@ void gerarArquivoDados(const char *nomeArquivo, int quantidade) {
         
         f.idade = 20 + (rand_grande() % 40); // Idade entre 20 e 59
         
-        // Variabilidade extrema de salários para os testes de intervalo funcionarem perfeitamente
+        // Variabilidade  de salários para os testes de intervalo funcionarem perfeitamente
         float salario_base = 3000.0 + (rand_grande() % 15000); 
         float centavos = (rand_grande() % 100) / 100.0;        
         f.salario = salario_base + centavos; 
@@ -110,9 +110,9 @@ void buscaSequencialPorSalario(const char *nomeArquivo, float salario_buscado, c
         else if (strcmp(operador, "<=") == 0 && f.salario <= salario_buscado) condicao_atendida = 1;
 
         if (condicao_atendida) {
-            // Imprime e contabiliza se não estivermos no teste de estresse
-            // (O controle do terminal está sendo feito pelo freopen no main.c)
-            imprimirFuncionario(f);
+            // manter a função comentada, pois foi utilizada somente para o teste de mesa (com menos de 100 registro conforme exigido no pdf) 
+            // e para não sujar a tela com milhares de impressões no benchmark pesado
+            //imprimirFuncionario(f); 
             encontrou_algum = 1;
         }
     }

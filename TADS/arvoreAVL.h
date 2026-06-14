@@ -3,8 +3,8 @@
 #include <stdio.h>
 
 typedef struct NoAVL {
-    int chave;               // O ID ou Matrícula do funcionário
-    int numero_registro;     // A posição dele no arquivo binário (ex: 0, 1, 2...)
+    int chave;           // O ID ou Matrícula do funcionário
+    int numero_registro; // A posição dele no arquivo binário (ex: 0, 1, 2...)
     int altura;
     struct NoAVL *esq;
     struct NoAVL *dir;

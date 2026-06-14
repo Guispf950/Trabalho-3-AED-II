@@ -179,7 +179,7 @@ int main() {
     for (int i = 0; i < QTD_TESTES; i++) {
         inicio = obter_tempo_atual();
         
-        // Mutando o terminal para não sujar a tela com milhares de impressões
+        // "Mutando" o terminal para não sujar a tela com milhares de impressões
         #ifdef _WIN32
             freopen("nul", "w", stdout);
         #else
